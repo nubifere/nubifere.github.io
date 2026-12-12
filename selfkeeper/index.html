@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>selfkeeper</title>
+<meta name="description" content="Selfkeeper puts your life together in one place: your photos, chats, posts and music, month by month. Free and open source, on your computer and your iPhone.">
+<meta property="og:title" content="selfkeeper">
+<meta property="og:description" content="Your photos, chats, posts and music in one place, month by month">
+<meta property="og:image" content="https://nubifere.com/img/lifekeeper.png">
+<link rel="canonical" href="https://nubifere.com/selfkeeper/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto+Slab:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --navy: #0f1b30; --ink: #111827; --muted: #5b6475; --line: #e5e7eb; --bg: #ffffff; --soft: #f6f7f9; --accent-ink: #2a5bd7; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 Inter, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+  a { color: var(--accent-ink); }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+  .text { max-width: 760px; }
+  nav { position: sticky; top: 0; z-index: 10; background: rgba(15, 27, 48, 0.92); border-bottom: 1px solid rgba(255,255,255,0.08); }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+  .brand { font: 700 20px/1 "Roboto Slab", Georgia, serif; color: #fff; text-decoration: none; }
+  nav ul { display: flex; gap: 28px; list-style: none; margin: 0; padding: 0; }
+  nav ul a { color: #c9d1e0; font-size: 15px; font-weight: 500; text-decoration: none; }
+  nav ul a:hover { color: #fff; }
+  header { background: var(--navy); color: #fff; padding: 72px 0 80px; }
+  header h1 { font: 700 clamp(36px, 6vw, 56px)/1.1 "Roboto Slab", Georgia, serif; margin: 0 0 16px; }
+  header p { font-size: clamp(17px, 2.2vw, 20px); color: #c9d1e0; margin: 0; max-width: 680px; }
+  section { padding: 56px 0; border-bottom: 1px solid var(--line); }
+  section:last-of-type { border-bottom: none; }
+  h2 { font: 700 28px/1.2 "Roboto Slab", Georgia, serif; color: var(--navy); margin: 0 0 14px; }
+  p { margin: 0 0 14px; }
+  .muted { color: var(--muted); }
+  code { font: 14px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: var(--soft); padding: 2px 6px; border-radius: 6px; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+  .links a { display: inline-flex; padding: 9px 16px; border-radius: 9px; font-weight: 600; font-size: 14px; border: 1px solid var(--line); color: var(--navy); background: #fff; text-decoration: none; }
+  .links a:hover { border-color: var(--navy); }
+  .links a.main { background: var(--navy); color: #fff; border-color: var(--navy); }
+  footer { background: var(--navy); color: #9aa6bd; padding: 40px 0; font-size: 15px; }
+  footer a { color: #c9d1e0; text-decoration: none; margin-right: 22px; }
+  footer a:hover { color: #fff; }
+  @media (max-width: 860px) { nav ul { display: none; } header { padding: 56px 0 64px; } section { padding: 44px 0; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="../">nubifere</a>
+    <ul>
+      <li><a href="../#tools">Tools</a></li>
+      <li><a href="../#projects">Projects</a></li>
+      <li><a href="https://github.com/nubifere">GitHub</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <h1>selfkeeper</h1>
+    <p>Selfkeeper puts your life together in one place: your photos, chats, posts and music, month by month, with where you lived, your trips, and the people you talked to. It's free and open source, and nothing leaves your computer or your iPhone.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="text">
+    <h2>On your computer</h2>
+    <p>The app for Windows and Mac makes one page of your life from the copies of your data that services let you download. It can also find the people in your photos, and answer questions about your life from your own records.</p>
+    <p class="muted">With Python, you can also install it with <code>pipx install lifekeeper</code>, its name until December 2026.</p>
+    <div class="links">
+      <a class="main" href="https://github.com/claudiakitova/selfkeeper/releases/latest">Download</a>
+      <a href="https://github.com/claudiakitova/selfkeeper">GitHub</a>
+    </div>
+  </section>
+
+  <section class="text">
+    <h2>On your phone</h2>
+    <p>The phone app, for iPhone and Android, reads the day and place of your photos and the downloads you add, and shows your years month by month, your trips, the people you talked to, and what happened on this day. It's on its way to the App Store and Google Play. Until then, you can try it on an iPhone with the free Expo Go app, and on Android with a test version.</p>
+    <div class="links">
+      <a href="https://github.com/claudiakitova/selfkeeper/blob/main/docs/iphone-app.md">Try it on iPhone</a>
+      <a href="https://github.com/claudiakitova/selfkeeper/blob/main/docs/android-app.md">Try it on Android</a>
+    </div>
+  </section>
+
+  <section class="text" id="help">
+    <h2>Help</h2>
+    <p>For questions, problems or ideas, open an issue or start a discussion on GitHub. Both are public, so please don't paste your own data there.</p>
+    <div class="links">
+      <a href="https://github.com/claudiakitova/selfkeeper/issues">Issues</a>
+      <a href="https://github.com/claudiakitova/selfkeeper/discussions">Discussions</a>
+    </div>
+  </section>
+
+  <section class="text" id="privacy">
+    <h2>Privacy</h2>
+    <p>Selfkeeper doesn't collect anything about you. It has no account, no analytics, no ads and no tracking.</p>
+    <div class="links">
+      <a href="privacy/">Privacy policy for the phone app</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="../">nubifere</a>
+    <a href="https://github.com/claudiakitova/selfkeeper">GitHub</a>
+    <a href="privacy/">Privacy</a>
+  </div>
+</footer>
+
+</body>
+</html>
